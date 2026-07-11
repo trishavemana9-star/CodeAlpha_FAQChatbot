@@ -1,0 +1,26 @@
+[
+  {
+    "question": "What is HTML?",
+    "answer": "HTML stands for HyperText Markup Language. It is used to create the structure of web pages."
+  },
+  {
+    "question": "What is CSS?",
+    "answer": "CSS stands for Cascading Style Sheets. It is used to style web pages."
+  },
+  {
+    "question": "What is JavaScript?",
+    "answer": "JavaScript is a programming language used to make web pages interactive."
+  },
+  {
+    "question": "What is CodeAlpha?",
+    "answer": "CodeAlpha is an internship platform that provides project-based learning opportunities."
+  },
+  {
+    "question": "How do I submit my project?",
+    "answer": "Upload your project to GitHub and submit the repository link as instructed."
+  },
+  {
+    "question": "What is AI?",
+    "answer": "Artificial Intelligence (AI) enables computers to perform tasks that normally require human intelligence."
+  }
+]
